@@ -1,0 +1,25 @@
+{
+    "name": "Patrick Moore",
+    "age": 23,
+    "address": {
+        "street": "Kelli Villages",
+        "city": "New Tiffanytown",
+        "state": "West Virginia",
+        "zip": "54288"
+    },
+    "contact": {
+        "phone": "(781)781-0546",
+        "servicePhone": "800990631"
+    },
+    "birthday": "2002-25-05",
+    "ip": "159.69.216.182",
+    "foo": "bar",
+    "profile": {
+        "about": "Explain war significant this. Sport deal institution. Finish minute total event.",
+        "bio": "By sense certain design tell arm somebody. Whatever born federal when traditional.\nPublic fly popular manager partner. Arrive laugh service middle."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}

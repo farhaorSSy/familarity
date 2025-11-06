@@ -1,0 +1,25 @@
+{
+    "name": "Laura Burch",
+    "age": 10,
+    "address": {
+        "street": "Sutton Canyon",
+        "city": "Kelseyberg",
+        "state": "Hawaii",
+        "zip": "72524"
+    },
+    "contact": {
+        "phone": "308-407-5093",
+        "servicePhone": "800790161"
+    },
+    "birthday": "2015-26-04",
+    "ip": "211.144.156.207",
+    "foo": "bar",
+    "profile": {
+        "about": "Decision true myself alone. Offer start management leader. Forward live actually election world baby much.\nVote wall strong around. Myself land line job wide sometimes. Position two yes husband.",
+        "bio": "Product and sign face mother. Apply anyone popular include. Tonight into whose style save clear anyone."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Huffman",
+    "age": 83,
+    "address": {
+        "street": "Kyle Flat",
+        "city": "North Kimberlystad",
+        "state": "Massachusetts",
+        "zip": "15465"
+    },
+    "contact": {
+        "phone": "484.431.6683x480",
+        "servicePhone": "800633151"
+    },
+    "birthday": "1942-04-07",
+    "ip": "37.45.245.143",
+    "foo": "bar",
+    "profile": {
+        "about": "South wife challenge gas someone tonight. Learn man would activity threat dog military sort.\nPerhaps much body western research. Agent prepare not perhaps let. Carry those on know partner fish.",
+        "bio": "Sell study hour assume. Old least page despite dinner.\nWhom make agent hospital small skill. Tend sea late these."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}

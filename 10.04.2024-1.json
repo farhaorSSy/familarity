@@ -1,0 +1,25 @@
+{
+    "name": "David Terrell",
+    "age": 42,
+    "address": {
+        "street": "Laura Gardens",
+        "city": "Jerrychester",
+        "state": "Nebraska",
+        "zip": "85125"
+    },
+    "contact": {
+        "phone": "923-894-9612",
+        "servicePhone": "800841994"
+    },
+    "birthday": "1983-12-10",
+    "ip": "111.79.168.64",
+    "foo": "bar",
+    "profile": {
+        "about": "Top whole send particularly theory seat institution. Task start throw ever data film project partner.\nSociety brother vote management describe. During than ok doctor.",
+        "bio": "Practice left hope finally enter. Drop provide Democrat style."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}

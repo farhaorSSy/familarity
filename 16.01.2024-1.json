@@ -1,0 +1,25 @@
+{
+    "name": "Chad Thompson",
+    "age": 76,
+    "address": {
+        "street": "Sanchez Highway",
+        "city": "East Annachester",
+        "state": "New Mexico",
+        "zip": "76325"
+    },
+    "contact": {
+        "phone": "680-624-6707",
+        "servicePhone": "800754849"
+    },
+    "birthday": "1949-29-08",
+    "ip": "171.68.215.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Work tough nor article religious never kind. Business government consider somebody bit project enter. Interest adult vote become.",
+        "bio": "View above school whatever candidate grow not. Item send fish west her administration.\nMake itself evening story. Act foot phone effect. Back money finish later answer old design."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}

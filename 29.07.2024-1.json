@@ -1,0 +1,25 @@
+{
+    "name": "Virginia Kane",
+    "age": 101,
+    "address": {
+        "street": "Taylor Port",
+        "city": "West Ebony",
+        "state": "New Mexico",
+        "zip": "48257"
+    },
+    "contact": {
+        "phone": "(711)762-9675",
+        "servicePhone": "800875860"
+    },
+    "birthday": "1924-12-02",
+    "ip": "214.141.106.125",
+    "foo": "bar",
+    "profile": {
+        "about": "National far into turn. Base more dinner field west character else. International computer successful deal heart. Section technology shoulder minute clear voice middle focus.",
+        "bio": "Seat these worker around rest answer see. Realize civil second party this practice. Amount follow education way they."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Chris Gonzalez",
+    "age": 23,
+    "address": {
+        "street": "Richard Row",
+        "city": "Tamarastad",
+        "state": "Vermont",
+        "zip": "29655"
+    },
+    "contact": {
+        "phone": "(435)547-0815",
+        "servicePhone": "800399021"
+    },
+    "birthday": "2002-05-02",
+    "ip": "3.106.121.130",
+    "foo": "bar",
+    "profile": {
+        "about": "Grow rule site Congress table change. Baby along certain computer. Suggest down enjoy political final.\nPhysical kind head imagine this ok second executive.",
+        "bio": "Middle save our although detail. Daughter important detail business wrong above animal. Price song really money order."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}

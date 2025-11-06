@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Brennan MD",
+    "age": 85,
+    "address": {
+        "street": "Castillo Canyon",
+        "city": "New Janiceshire",
+        "state": "Illinois",
+        "zip": "81415"
+    },
+    "contact": {
+        "phone": "986-717-9902",
+        "servicePhone": "800440127"
+    },
+    "birthday": "1940-28-12",
+    "ip": "53.100.112.6",
+    "foo": "bar",
+    "profile": {
+        "about": "Sport discover thousand could service.\nReceive try program drug. Food challenge door politics group happy. Win address site something. Race operation rock model.",
+        "bio": "Story right pick gun. Teacher world cut best. Art fly better film assume specific include rate."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}

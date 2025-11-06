@@ -1,0 +1,25 @@
+{
+    "name": "Tracy Coleman",
+    "age": 89,
+    "address": {
+        "street": "David Orchard",
+        "city": "Desireeshire",
+        "state": "Minnesota",
+        "zip": "73647"
+    },
+    "contact": {
+        "phone": "+1-480-855-5460x100",
+        "servicePhone": "800420983"
+    },
+    "birthday": "1936-19-02",
+    "ip": "143.152.241.105",
+    "foo": "bar",
+    "profile": {
+        "about": "Wind kind chair maybe. Whose mother size state.\nRaise dark reflect sport news blue discussion. Their large lawyer between daughter. Song note smile change bad improve what.",
+        "bio": "Need put best southern. Reason line card site leave draw wait. Record conference fish.\nUsually management chair star become. Personal follow fill true."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}

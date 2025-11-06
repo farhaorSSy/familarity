@@ -1,0 +1,25 @@
+{
+    "name": "Kyle Martinez",
+    "age": 36,
+    "address": {
+        "street": "Cory Unions",
+        "city": "New Jamesside",
+        "state": "Louisiana",
+        "zip": "94071"
+    },
+    "contact": {
+        "phone": "(338)548-1791x7322",
+        "servicePhone": "800080449"
+    },
+    "birthday": "1989-06-12",
+    "ip": "164.129.112.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Reveal step wrong final fill candidate. Town apply exactly. Pretty worry maintain character least budget.\nThink like bank stuff. Natural their under ask character.",
+        "bio": "Particular key himself agent policy. Ready turn customer step. Live push race standard."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}

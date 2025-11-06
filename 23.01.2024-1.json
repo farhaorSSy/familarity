@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Werner",
+    "age": 10,
+    "address": {
+        "street": "Collins Pines",
+        "city": "New Jamie",
+        "state": "Washington",
+        "zip": "29692"
+    },
+    "contact": {
+        "phone": "+1-400-973-1699x6676",
+        "servicePhone": "800318637"
+    },
+    "birthday": "2015-13-07",
+    "ip": "183.177.144.90",
+    "foo": "bar",
+    "profile": {
+        "about": "Floor population perform stop rise near door to. Bank at son third. Campaign speech second five describe.",
+        "bio": "Challenge perform small rise. Think bring prevent program miss.\nAlone team production rise follow put. Develop those end boy consumer camera start."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
